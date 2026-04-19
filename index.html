@@ -1,0 +1,2134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Molina & Asociados | Estudio Jurídico y Contable en Orán, Salta</title>
+  <meta name="description" content="Estudio Jurídico y Contable en Orán, Salta. Derecho Penal 24 hs, Familia, Laboral, Civil, Consumidor, Administrativo y servicios contables. Dirección: Belgrano 517. Consultas por WhatsApp." />
+
+  <!-- Open Graph (para compartir en redes) -->
+  <meta property="og:title" content="Molina & Asociados | Estudio Jurídico y Contable en Orán" />
+  <meta property="og:description" content="Asesoramiento jurídico-contable integral. Urgencias penales 24 hs. Atención en Orán, Salta." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://estudiomolinaasociados.com/" />
+  <meta property="og:image" content="https://estudiomolinaasociados.com/img/og.jpg" />
+
+  <!-- Favicon (opcional: agregue /img/favicon.png) -->
+  <link rel="icon" href="img/favicon.png" />
+
+  <!-- Fonts: optimización (2 familias) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" />
+
+  <!-- Schema.org (SEO local) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LegalService",
+    "name": "Estudio Jurídico y Contable Molina & Asociados",
+    "image": "https://estudiomolinaasociados.com/img/og.jpg",
+    "telephone": "+54 9 3878 413039",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Belgrano 517",
+      "addressLocality": "San Ramón de la Nueva Orán",
+      "addressRegion": "Salta",
+      "addressCountry": "AR"
+    },
+    "areaServed": ["San Ramón de la Nueva Orán", "Salta"],
+    "url": "https://estudiomolinaasociados.com/"
+  }
+  </script>
+
+  <style>
+    :root {
+      --dorado: #c5a059;
+      --azul-oscuro: #1a2530;
+      --gris-claro: #f4f4f4;
+    }
+
+    html { scroll-behavior: smooth; }
+    section { scroll-margin-top: 90px; }
+
+    /* Fondo (parallax en desktop; desactivado en móvil) */
+    body {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 1rem;
+      line-height: 1.75;
+      letter-spacing: 0.01em;
+      background: url('img/hero-bg-nuevo.png') no-repeat center center fixed;
+      background-size: cover;
+      overflow-x: hidden;
+    }
+    @media (max-width: 991.98px) {
+      body {
+        background-attachment: scroll;
+        background-position: center top;
+      }
+    }
+
+    /* NAVBAR */
+    .navbar-custom { overflow: visible;
+      background-color: transparent !important;
+      padding: 18px 0;
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+      transition: background 0.25s ease, box-shadow 0.25s ease, padding 0.25s ease;
+    }
+    .navbar-scrolled {
+      background: rgba(26, 37, 48, 0.92) !important;
+      backdrop-filter: blur(6px);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+      padding: 10px 0;
+    }
+    .navbar-brand-text {
+      font-family: 'DM Serif Display', serif;
+      letter-spacing: 1px;
+      font-weight: 700;
+      color: white !important;
+      text-transform: uppercase;
+      font-size: 0.9rem;
+      text-shadow: 0 2px 6px rgba(0,0,0,0.7);
+    }
+    .nav-link {
+      color: white !important;
+      font-size: 0.78rem;
+      letter-spacing: 1.2px;
+      margin: 0 6px;
+      text-transform: uppercase;
+      font-weight: 500;
+      text-shadow: 0 2px 4px rgba(0,0,0,0.9);
+      white-space: nowrap;
+    }
+    /* Navbar brand more compact to give nav more room */
+    .navbar-brand-text span {
+      display: none;
+    }
+    @media (min-width: 1100px) {
+      .navbar-brand-text span { display: inline; }
+      .nav-link { margin: 0 8px; font-size: 0.8rem; }
+    }
+
+    /* HERO */
+    .hero-section {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(0,0,0,0.35);
+      position: relative;
+      padding-top: 80px;
+    }
+
+    h1.titulo-principal {
+      font-family: 'DM Serif Display', serif;
+      font-weight: 700;
+      font-size: 4.3rem;
+      color: white;
+      text-shadow: 0 5px 15px rgba(0,0,0,1);
+      margin-bottom: 10px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+    @media (max-width: 575.98px) {
+      h1.titulo-principal { font-size: 2.6rem; }
+    }
+
+    p.subtitulo {
+      font-family: 'DM Sans', sans-serif;
+      color: #f8f9fa;
+      font-size: 1.1rem;
+      letter-spacing: 5px;
+      text-transform: uppercase;
+      text-shadow: 0 2px 10px rgba(0,0,0,1);
+      margin-top: 10px;
+      font-weight: 400;
+      border-top: 1px solid rgba(255,255,255,0.5);
+      display: inline-block;
+      padding-top: 15px;
+    }
+
+    .hero-ctas {
+      margin-top: 28px;
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .btn-hero {
+      border-radius: 0;
+      padding: 12px 22px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-weight: 700;
+      font-size: 0.85rem;
+    }
+    .btn-hero-primary {
+      background: var(--dorado);
+      border: 1px solid var(--dorado);
+      color: white;
+    }
+    .btn-hero-primary:hover {
+      filter: brightness(0.95);
+      color: white;
+    }
+    .btn-hero-secondary {
+      background: transparent;
+      border: 1px solid rgba(255,255,255,0.7);
+      color: white;
+    }
+    .btn-hero-secondary:hover {
+      border-color: var(--dorado);
+      color: var(--dorado);
+    }
+
+    /* Dirección clickeable bajo los botones del hero */
+    .hero-address a {
+      color: rgba(255,255,255,0.78);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(255,255,255,0.25);
+    }
+    .hero-address a:hover {
+      color: var(--dorado);
+      border-bottom-color: var(--dorado);
+    }
+
+    /* Barra inferior (urgencias) */
+    .urgencias-bar-bottom {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      background: rgba(26, 37, 48, 0.97);
+      color: white;
+      text-align: center;
+      padding: 20px 14px;
+      font-weight: 800;
+      letter-spacing: 0.8px;
+      font-size: 1.08rem;
+      border-top: 4px solid var(--dorado);
+      z-index: 10;
+    }
+    .urgencias-bar-bottom a {
+      color: white;
+      font-weight: 900;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(255,255,255,0.35);
+    }
+    .urgencias-bar-bottom a:hover {
+      color: var(--dorado);
+      border-bottom-color: var(--dorado);
+    }
+    @media (max-width: 575.98px) {
+      .urgencias-bar-bottom {
+        padding: 18px 12px;
+        font-size: 1rem;
+      }
+    }
+
+    /* Google badge */
+    .google-badge{
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      padding:10px 14px;
+      text-decoration:none;
+      border: 1px solid rgba(255,255,255,0.22);
+      background: rgba(0,0,0,0.35);
+      color: rgba(255,255,255,0.9);
+      font-weight: 800;
+      letter-spacing: 0.4px;
+      transition: 0.25s;
+    }
+    .google-badge:hover{
+      border-color: var(--dorado);
+      color: var(--dorado);
+    }
+    .google-badge .gb-title{ font-weight: 900; }
+    .google-badge .gb-stars{ color: var(--dorado); letter-spacing: 2px; }
+    .google-badge .gb-text{ color: rgba(255,255,255,0.85); font-weight: 700; text-transform: none; letter-spacing: 0; }
+    .google-badge:hover .gb-text{ color: var(--dorado); }
+
+    /* Secciones comunes */
+    .section-title {
+      font-family: 'DM Serif Display', serif;
+      font-size: 2.8rem;
+      margin-bottom: 18px;
+      text-align: center;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+    .divider-gold {
+      width: 80px;
+      height: 3px;
+      background: var(--dorado);
+      margin: 0 auto 45px auto;
+    }
+
+    /* SERVICIOS */
+    .services-container {
+      background-color: rgba(0, 0, 0, 0.75);
+      padding: 95px 0;
+      border-top: 1px solid rgba(255,255,255,0.1);
+    }
+    .card-servicio-pro {
+      background: white;
+      padding: 38px 22px;
+      text-align: center;
+      border-radius: 2px;
+      height: 100%;
+      transition: 0.35s;
+      position: relative;
+      overflow: hidden;
+    }
+    .card-servicio-pro::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0;
+      width: 0%;
+      height: 4px;
+      background: var(--dorado);
+      transition: 0.35s;
+    }
+    .card-servicio-pro:hover::after { width: 100%; }
+    .card-servicio-pro:hover { transform: translateY(-5px); box-shadow: 0 15px 30px rgba(0,0,0,0.4); }
+    .icon-gold { font-size: 3rem; color: var(--dorado); margin-bottom: 22px; display: block; }
+    .card-servicio-pro h4 {
+      font-family: 'DM Serif Display', serif;
+      font-weight: 700;
+      color: var(--azul-oscuro);
+      margin-bottom: 12px;
+      text-transform: uppercase;
+      font-size: 1.05rem;
+      letter-spacing: 1px;
+    }
+    .card-servicio-pro p { font-size: 0.92rem; color: #666; line-height: 1.6; margin-bottom: 22px; }
+    .btn-consultar {
+      color: var(--azul-oscuro);
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      border-bottom: 1px solid #ddd;
+      padding-bottom: 3px;
+      transition: 0.25s;
+    }
+    .btn-consultar:hover { color: var(--dorado); border-color: var(--dorado); }
+
+    .services-cta {
+      margin-top: 38px;
+      background: rgba(26, 37, 48, 0.92);
+      border-left: 6px solid var(--dorado);
+      padding: 22px;
+      color: white;
+      display: flex;
+      gap: 16px;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .services-cta strong { font-family: 'DM Serif Display', serif; letter-spacing: 0.5px; }
+    .services-cta .cta-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+    .btn-cta {
+      border-radius: 0;
+      padding: 10px 16px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-weight: 800;
+      font-size: 0.78rem;
+      border: 1px solid transparent;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .btn-cta-whatsapp { background: var(--dorado); color: white; border-color: var(--dorado); }
+    .btn-cta-whatsapp:hover { filter: brightness(0.95); color: white; }
+    .btn-cta-call { background: transparent; color: white; border-color: rgba(255,255,255,0.5); }
+    .btn-cta-call:hover { border-color: var(--dorado); color: var(--dorado); }
+
+    /* POR QUÉ ELEGIRNOS */
+    .why-section {
+      background: rgba(26, 37, 48, 0.95);
+      padding: 80px 0;
+      border-top: 1px solid rgba(255,255,255,0.1);
+    }
+    .why-card {
+      background: white;
+      border-radius: 2px;
+      padding: 28px 22px;
+      height: 100%;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+      transition: 0.35s;
+    }
+    .why-card:hover { transform: translateY(-6px); box-shadow: 0 20px 40px rgba(197, 160, 89, 0.2); }
+    .why-card h5 {
+      font-family: 'DM Serif Display', serif;
+      font-weight: 700;
+      color: var(--azul-oscuro);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-size: 1rem;
+      margin-bottom: 10px;
+    }
+    .why-card p { color: #666; font-size: 0.92rem; line-height: 1.6; margin: 0; }
+
+    /* RESEÑAS / PRUEBA SOCIAL */
+    .reviews-section {
+      background: rgba(0,0,0,0.75);
+      padding: 85px 0;
+      border-top: 1px solid rgba(255,255,255,0.1);
+    }
+    .review-card {
+      background: white;
+      border-radius: 2px;
+      padding: 26px 22px;
+      height: 100%;
+      position: relative;
+    }
+    .review-card .quote {
+      font-size: 0.95rem;
+      color: #444;
+      line-height: 1.7;
+      margin-bottom: 16px;
+    }
+    .review-card .author {
+      font-weight: 800;
+      color: var(--azul-oscuro);
+      font-size: 0.9rem;
+      letter-spacing: 0.3px;
+      margin: 0;
+    }
+    .review-card .meta {
+      color: #777;
+      font-size: 0.8rem;
+      margin: 0;
+    }
+    .stars { color: var(--dorado); letter-spacing: 2px; font-size: 0.9rem; margin-bottom: 10px; }
+
+    /* STAFF */
+    .staff-section-premium {
+      background-color: rgba(26, 37, 48, 0.95);
+      padding: 80px 0;
+      border-top: 1px solid rgba(255,255,255,0.1);
+    }
+    .staff-card {
+      background: white;
+      border-radius: 4px;
+      overflow: hidden;
+      height: 100%;
+      transition: all 0.35s ease;
+      position: relative;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+    .staff-card:hover { transform: translateY(-10px); box-shadow: 0 20px 40px rgba(197, 160, 89, 0.2); }
+
+    .img-wrapper{
+      width: 100%;
+      height: 260px;
+      overflow: hidden;
+      background: #eee;
+    }
+    @media (max-width: 575.98px){
+      .img-wrapper{ height: 220px; }
+    }
+    .img-wrapper img{
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center center;
+      transition: 0.5s;
+      filter: grayscale(20%);
+    }
+
+    .card-content {
+      padding: 25px 20px;
+      text-align: center;
+      border-bottom: 4px solid transparent;
+      transition: 0.3s;
+    }
+    .staff-card:hover .card-content { border-bottom-color: var(--dorado); }
+    .card-content h4 { font-family: 'DM Serif Display', serif; font-weight: 700; color: #1a2530; margin-bottom: 10px; font-size: 1.15rem; }
+    .badge-gold { background-color: var(--dorado); color: white; padding: 4px 12px; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1px; font-weight: 700; border-radius: 50px; display: inline-block; margin-bottom: 15px; }
+    .university { font-size: 0.82rem; color: #666; font-style: italic; border-top: 1px solid #eee; padding-top: 15px; margin-bottom: 15px; }
+    .staff-contact { text-decoration: none; color: var(--azul-oscuro); font-weight: 800; font-size: 0.85rem; display: inline-flex; align-items: center; gap: 6px; transition: 0.25s; }
+    .staff-contact:hover { color: var(--dorado); }
+
+    /* FAQ */
+    .faq-section {
+      background: white;
+      padding: 80px 0;
+      border-top: 1px solid #eee;
+    }
+    .accordion-button {
+      font-weight: 700;
+      letter-spacing: 0.2px;
+    }
+    .accordion-button:not(.collapsed) {
+      background: rgba(197, 160, 89, 0.12);
+      color: var(--azul-oscuro);
+      box-shadow: none;
+    }
+    .accordion-button:focus { box-shadow: none; border-color: rgba(197, 160, 89, 0.55); }
+
+    /* CONTACTO + MAPA */
+    .contact-map-section {
+      background-color: white;
+      padding: 80px 0;
+    }
+    .contact-form-box {
+      background: #f9f9f9;
+      padding: 40px;
+      border-radius: 4px;
+      border-left: 5px solid var(--dorado);
+      height: 100%;
+    }
+    .form-control {
+      border-radius: 0;
+      border: 1px solid #ddd;
+      padding: 12px;
+      margin-bottom: 18px;
+    }
+    .form-control:focus {
+      box-shadow: none;
+      border-color: var(--dorado);
+    }
+    .btn-enviar {
+      background-color: var(--azul-oscuro);
+      color: white;
+      padding: 12px 30px;
+      border: none;
+      text-transform: uppercase;
+      font-weight: 800;
+      letter-spacing: 1px;
+      transition: 0.25s;
+      width: 100%;
+      border-radius: 0;
+    }
+    .btn-enviar:hover { background-color: var(--dorado); color: white; }
+
+    .btn-wa {
+      background: #25d366;
+      color: white;
+      border: none;
+      padding: 12px 30px;
+      width: 100%;
+      border-radius: 0;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      transition: 0.25s;
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+    }
+    .btn-wa:hover { filter: brightness(0.95); color: white; }
+
+    .map-container {
+      height: 100%;
+      min-height: 450px;
+      border: 1px solid #ddd;
+      background-color: #eee;
+    }
+
+    .small-legal {
+      font-size: 0.8rem;
+      color: #666;
+      line-height: 1.5;
+      margin-top: 10px;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #111;
+      color: #777;
+      padding: 55px 0;
+      font-size: 0.92rem;
+    }
+    footer h5 {
+      color: white;
+      font-family: 'DM Serif Display', serif;
+      letter-spacing: 1px;
+      margin-bottom: 18px;
+      text-transform: uppercase;
+    }
+    .footer-link {
+      color: #aaa;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(255,255,255,0.15);
+    }
+    .footer-link:hover { color: var(--dorado); border-bottom-color: var(--dorado); }
+    .footer-badges {
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-top: 10px;
+    }
+    .footer-badge {
+      border: 1px solid rgba(255,255,255,0.15);
+      padding: 6px 10px;
+      font-size: 0.78rem;
+      color: #bbb;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+    }
+
+    /* Botón flotante WhatsApp */
+    .whatsapp-float {
+      position: fixed; width: 60px; height: 60px; bottom: 30px; right: 30px;
+      background-color: #25d366; color: white; border-radius: 50%;
+      text-align: center; font-size: 30px; z-index: 1000;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.5); text-decoration: none;
+      animation: pulse 2s infinite;
+    }
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+      70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+    }
+
+    /* Banner de éxito del formulario */
+    .form-alert {
+      display: none;
+      margin-top: 14px;
+      padding: 12px;
+      border-left: 5px solid var(--dorado);
+      background: rgba(197, 160, 89, 0.12);
+      color: var(--azul-oscuro);
+      font-weight: 700;
+      letter-spacing: 0.2px;
+      font-size: 0.9rem;
+    }
+
+
+    /* ── ANIMACIONES GENERALES ── */
+    @media (prefers-reduced-motion: no-preference) {
+
+      /* Fade-in al hacer scroll */
+      .fade-in {
+        opacity: 0;
+        transform: translateY(28px);
+        transition: opacity 0.65s ease, transform 0.65s ease;
+      }
+      .fade-in.visible { opacity: 1; transform: translateY(0); }
+
+      /* Slide desde izquierda */
+      .slide-left {
+        opacity: 0;
+        transform: translateX(-36px);
+        transition: opacity 0.6s ease, transform 0.6s ease;
+      }
+      .slide-left.visible { opacity: 1; transform: translateX(0); }
+
+      /* Slide desde derecha */
+      .slide-right {
+        opacity: 0;
+        transform: translateX(36px);
+        transition: opacity 0.6s ease, transform 0.6s ease;
+      }
+      .slide-right.visible { opacity: 1; transform: translateX(0); }
+
+      /* Delay helpers */
+      .delay-1 { transition-delay: 0.1s; }
+      .delay-2 { transition-delay: 0.2s; }
+      .delay-3 { transition-delay: 0.3s; }
+      .delay-4 { transition-delay: 0.4s; }
+      .delay-5 { transition-delay: 0.5s; }
+
+      /* Divisor dorado animado */
+      .divider-gold {
+        width: 0;
+        transition: width 0.7s cubic-bezier(0.4, 0, 0.2, 1) 0.2s;
+      }
+      .divider-gold.visible { width: 80px; }
+
+      /* WhatsApp float — pulso mejorado */
+      @keyframes pulse-wa {
+        0%   { box-shadow: 0 0 0 0 rgba(37,211,102,0.6); }
+        60%  { box-shadow: 0 0 0 18px rgba(37,211,102,0); }
+        100% { box-shadow: 0 0 0 0 rgba(37,211,102,0); }
+      }
+      .whatsapp-float { animation: pulse-wa 2.2s ease infinite; }
+
+      /* Stat numbers — hover glow */
+      .stat-item:hover .stat-number {
+        text-shadow: 0 0 18px rgba(197,160,89,0.5);
+        transition: text-shadow 0.3s ease;
+      }
+
+      /* Cards hover mejorado */
+      .card-servicio-pro {
+        transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.4s ease;
+      }
+      .card-servicio-pro:hover {
+        transform: translateY(-7px);
+        box-shadow: 0 18px 40px rgba(197,160,89,0.18);
+      }
+
+      .staff-card {
+        transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.4s ease;
+      }
+
+      /* News cards hover */
+      .news-card-item {
+        transition: transform 0.35s ease, box-shadow 0.35s ease;
+      }
+      .news-card-item:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 16px 36px rgba(26,37,48,0.15);
+      }
+    }
+
+    /* STATS BAR */
+    .stats-bar {
+      background: var(--azul-oscuro);
+      border-top: 1px solid rgba(255,255,255,0.08);
+      border-bottom: 4px solid var(--dorado);
+      padding: 38px 0;
+    }
+    .stat-item { text-align: center; padding: 8px 20px; }
+    .stat-number {
+      font-family: 'DM Serif Display', serif;
+      font-size: 2.6rem;
+      font-weight: 700;
+      color: var(--dorado);
+      line-height: 1;
+      margin-bottom: 6px;
+    }
+    .stat-label {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: rgba(255,255,255,0.65);
+      font-weight: 600;
+    }
+    .stat-divider {
+      width: 1px;
+      background: rgba(255,255,255,0.12);
+      align-self: stretch;
+      margin: 0 8px;
+    }
+    /* STAFF SPECS */
+    .staff-specs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      justify-content: center;
+      margin-bottom: 14px;
+    }
+    .staff-spec {
+      font-size: 0.7rem;
+      padding: 3px 9px;
+      border: 1px solid rgba(26,37,48,0.18);
+      color: var(--azul-oscuro);
+      border-radius: 50px;
+      font-weight: 600;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+    }
+
+    /* PRENSA / NOTICIAS */
+    .prensa-section {
+      background: white;
+      padding: 80px 0;
+      border-top: 1px solid #eee;
+    }
+    .news-card-item {
+      background: white;
+      border: 1px solid #eee;
+      border-radius: 6px;
+      overflow: hidden;
+      height: 100%;
+    }
+    .news-card-thumb {
+      height: 160px;
+      background: var(--azul-oscuro);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .news-card-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.7;
+    }
+    .news-card-thumb .news-cat-badge {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: var(--dorado);
+      color: #412402;
+      font-size: 0.68rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 20px;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+    }
+    .news-card-thumb .news-icon-bg {
+      font-size: 2.5rem;
+      opacity: 0.2;
+      color: white;
+    }
+    .news-card-body { padding: 18px 18px 20px; }
+    .news-card-date {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #999;
+      margin-bottom: 8px;
+    }
+    .news-card-title {
+      font-family: 'DM Serif Display', serif;
+      font-size: 1.08rem;
+      font-weight: 600;
+      color: var(--azul-oscuro);
+      line-height: 1.4;
+      margin-bottom: 10px;
+    }
+    .news-card-source {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 0.78rem;
+      color: #777;
+    }
+    .news-source-dot {
+      width: 6px; height: 6px;
+      background: var(--dorado);
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+    .news-card-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--azul-oscuro);
+      text-decoration: none;
+      margin-top: 14px;
+      border-bottom: 1px solid #ddd;
+      padding-bottom: 2px;
+      transition: 0.2s;
+    }
+    .news-card-link:hover { color: var(--dorado); border-color: var(--dorado); }
+    .news-empty {
+      text-align: center;
+      padding: 60px 20px;
+      color: #aaa;
+    }
+    .news-empty i { font-size: 2.5rem; display: block; margin-bottom: 12px; }
+
+    /* ADMIN PANEL */
+    .admin-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.7);
+      z-index: 9999;
+      align-items: center;
+      justify-content: center;
+    }
+    .admin-overlay.show { display: flex; }
+    .admin-modal {
+      background: white;
+      border-radius: 8px;
+      padding: 36px 40px;
+      width: 100%;
+      max-width: 520px;
+      max-height: 90vh;
+      overflow-y: auto;
+      border-top: 5px solid var(--dorado);
+    }
+    .admin-modal h4 {
+      font-family: 'DM Serif Display', serif;
+      color: var(--azul-oscuro);
+      font-size: 1.5rem;
+      margin-bottom: 20px;
+    }
+    .admin-form-group { margin-bottom: 16px; }
+    .admin-form-group label {
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: #555;
+      display: block;
+      margin-bottom: 5px;
+    }
+    .admin-form-group input,
+    .admin-form-group select,
+    .admin-form-group textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.92rem;
+    }
+    .admin-form-group input:focus,
+    .admin-form-group select:focus,
+    .admin-form-group textarea:focus {
+      outline: none;
+      border-color: var(--dorado);
+    }
+    .admin-btn-primary {
+      background: var(--azul-oscuro);
+      color: white;
+      border: none;
+      padding: 12px 24px;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.82rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: 0.2s;
+      width: 100%;
+      margin-top: 4px;
+    }
+    .admin-btn-primary:hover { background: var(--dorado); }
+    .admin-btn-secondary {
+      background: transparent;
+      color: #999;
+      border: 1px solid #ddd;
+      padding: 10px 20px;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.8rem;
+      border-radius: 4px;
+      cursor: pointer;
+      margin-top: 8px;
+      width: 100%;
+    }
+    .news-list-admin { margin-top: 20px; border-top: 1px solid #eee; padding-top: 16px; }
+    .news-list-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 0;
+      border-bottom: 1px solid #f4f4f4;
+      font-size: 0.85rem;
+      color: #444;
+    }
+    .news-list-item button {
+      background: none;
+      border: none;
+      color: #dc3545;
+      cursor: pointer;
+      font-size: 1rem;
+      padding: 0 4px;
+    }
+    .admin-trigger {
+      position: fixed;
+      bottom: 100px;
+      right: 30px;
+      width: 42px;
+      height: 42px;
+      background: var(--azul-oscuro);
+      color: white;
+      border: none;
+      border-radius: 50%;
+      font-size: 1.1rem;
+      cursor: pointer;
+      z-index: 998;
+      opacity: 0.5;
+      transition: opacity 0.2s;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .admin-trigger:hover { opacity: 1; }
+
+  </style>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/docxtemplater/3.37.11/docxtemplater.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pizzip/3.1.4/pizzip.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pizzip/3.1.4/pizzip-utils.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/FileSaver.js/2.0.5/FileSaver.min.js"></script>
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-custom" aria-label="Navegación principal">
+    <div class="container">
+      <a class="navbar-brand navbar-brand-text d-flex align-items-center gap-2" href="#inicio">
+        <img src="img/logo-molina.png" alt="Logo Molina &amp; Asociados" height="110" style="opacity:.92;position:relative;margin-top:-28px;margin-bottom:-28px;">
+        <span class="d-none d-xl-inline">Molina &amp; Asociados</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+        <ul class="navbar-nav align-items-center">
+          <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#servicios">Áreas de Práctica</a></li>
+          <li class="nav-item"><a class="nav-link" href="#staff">Staff</a></li>
+          <li class="nav-item">
+              <a class="nav-link text-warning fw-bold" href="formulario.html" target="_blank">Herramientas <i class="bi bi-box-arrow-up-right ms-1" style="font-size: 0.7rem;"></i></a>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="#prensa">Prensa</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto-mapa">Contacto</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="inicio" class="hero-section">
+    <div class="container text-center">
+      <h1 class="titulo-principal">MOLINA & ASOCIADOS</h1>
+      <p class="subtitulo">ESTUDIO JURÍDICO CONTABLE</p>
+
+      <div class="hero-ctas">
+        <a class="btn btn-hero btn-hero-primary"
+           href="https://wa.me/5493878413039?text=Hola%20Molina%20%26%20Asociados.%20Quisiera%20realizar%20una%20consulta."
+           target="_blank" rel="noopener">
+          <i class="bi bi-whatsapp"></i> Consulta por WhatsApp
+        </a>
+
+        <a class="btn btn-hero btn-hero-secondary"
+           href="tel:+543878413039">
+          <i class="bi bi-telephone"></i> Llamar ahora
+        </a>
+      </div>
+
+      <div class="mt-4 hero-address" style="letter-spacing:0.4px;">
+        <a href="https://www.google.com/maps/place/Molina+%26+Asociados+-+Estudio+Jur%C3%ADdico+Contable+Or%C3%A1n/@-23.127681,-64.3231986,20z"
+           target="_blank" rel="noopener">
+          <i class="bi bi-geo-alt-fill" style="color: var(--dorado);"></i>
+          Belgrano 517 — Orán, Salta
+        </a>
+      </div>
+    </div>
+
+    <div class="urgencias-bar-bottom">
+      <i class="bi bi-shield-fill-exclamation text-warning me-2"></i>
+      URGENCIAS PENALES 24 HS:
+      <a href="https://wa.me/5493878413039?text=Urgencia%20penal.%20Necesito%20asistencia%20inmediata."
+         class="mx-2" target="_blank" rel="noopener">
+         +54 9 3878 413039
+      </a>
+      <span class="d-none d-md-inline mx-2 text-secondary">|</span>
+      <span class="d-block d-md-inline">
+        <i class="bi bi-building me-1" style="color: var(--dorado);"></i>
+        Atención en Orán y toda Salta
+      </span>
+    </div>
+  </section>
+
+  <!-- ESTADÍSTICAS -->
+  <section class="stats-bar">
+    <div class="container">
+      <div class="d-flex flex-wrap justify-content-center align-items-center">
+        <div class="stat-item fade-in">
+          <div class="stat-number" data-target="15" data-prefix="+" data-suffix="">0</div>
+          <div class="stat-label">Años de experiencia</div>
+        </div>
+        <div class="stat-divider d-none d-md-block"></div>
+        <div class="stat-item fade-in">
+          <div class="stat-number" data-target="4" data-prefix="" data-suffix="">0</div>
+          <div class="stat-label">Profesionales</div>
+        </div>
+        <div class="stat-divider d-none d-md-block"></div>
+        <div class="stat-item fade-in">
+          <div class="stat-number" data-target="8" data-prefix="" data-suffix="">0</div>
+          <div class="stat-label">Áreas de práctica</div>
+        </div>
+        <div class="stat-divider d-none d-md-block"></div>
+        <div class="stat-item fade-in">
+          <div class="stat-number" data-target="24" data-prefix="" data-suffix="hs">0hs</div>
+          <div class="stat-label">Urgencias penales</div>
+        </div>
+        <div class="stat-divider d-none d-md-block"></div>
+        <div class="stat-item fade-in">
+          <div class="stat-number" data-target="100" data-prefix="" data-suffix="%">0%</div>
+          <div class="stat-label">Confidencialidad</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section id="servicios" class="services-container">
+    <div class="container">
+      <h2 class="section-title text-white">Nuestras Áreas de Práctica</h2>
+      <div class="divider-gold"></div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <div class="card-servicio-pro fade-in">
+            <i class="bi bi-shield-shaded icon-gold"></i>
+            <h4>Derecho Penal</h4>
+            <p>Defensa técnica 24 hs, excarcelaciones, imputaciones y asistencia inmediata.</p>
+            <a href="https://wa.me/5493878413039?text=Consulta%20Penal" target="_blank" rel="noopener" class="btn-consultar">Consultar</a>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="card-servicio-pro fade-in">
+            <i class="bi bi-people icon-gold"></i>
+            <h4>Familia</h4>
+            <p>Divorcios, cuotas alimentarias, régimen de comunicación y filiaciones.</p>
+            <a href="https://wa.me/5493878413039?text=Consulta%20Familia" target="_blank" rel="noopener" class="btn-consultar">Consultar</a>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="card-servicio-pro fade-in">
+            <i class="bi bi-briefcase icon-gold"></i>
+            <h4>Laboral</h4>
+            <p>Despidos injustificados, trabajo en negro e indemnizaciones.</p>
+            <a href="https://wa.me/5493878413039?text=Consulta%20Laboral" target="_blank" rel="noopener" class="btn-consultar">Consultar</a>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="card-servicio-pro fade-in">
+            <i class="bi bi-activity icon-gold"></i>
+            <h4>ART y Accidentes</h4>
+            <p>Reclamos integrales por accidentes laborales y enfermedades profesionales.</p>
+            <a href="https://wa.me/5493878413039?text=Consulta%20ART" target="_blank" rel="noopener" class="btn-consultar">Consultar</a>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="card-servicio-pro fade-in">
+            <i class="bi bi-house-door icon-gold"></i>
+            <h4>Derecho Civil</h4>
+            <p>Contratos, daños y perjuicios, sucesiones y desalojos.</p>
+            <a href="https://wa.me/5493878413039?text=Consulta%20Civil" target="_blank" rel="noopener" class="btn-consultar">Consultar</a>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="card-servicio-pro fade-in">
+            <i class="bi bi-building icon-gold"></i>
+            <h4>Administrativo</h4>
+            <p>Reclamos y recursos ante el Estado municipal y provincial.</p>
+            <a href="https://wa.me/5493878413039?text=Consulta%20Administrativo" target="_blank" rel="noopener" class="btn-consultar">Consultar</a>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="card-servicio-pro fade-in">
+            <i class="bi bi-basket icon-gold"></i>
+            <h4>Consumidor</h4>
+            <p>Defensa ante productos fallados, servicios y estafas bancarias.</p>
+            <a href="https://wa.me/5493878413039?text=Consulta%20Consumidor" target="_blank" rel="noopener" class="btn-consultar">Consultar</a>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="card-servicio-pro fade-in">
+            <i class="bi bi-calculator icon-gold"></i>
+            <h4>Contable</h4>
+            <p>Impuestos, balances, monotributo y liquidación de sueldos.</p>
+            <a href="https://wa.me/5493878413039?text=Consulta%20Contable" target="_blank" rel="noopener" class="btn-consultar">Consultar</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="services-cta mt-5">
+        <div>
+          <strong>¿No sabe qué área corresponde?</strong>
+          <div class="text-white-50" style="font-size:0.92rem;">Escríbanos y derivamos su consulta al profesional adecuado. Atención con confidencialidad, planes de pago y medios electrónicos.</div>
+        </div>
+        <div class="cta-actions">
+          <a class="btn-cta btn-cta-whatsapp" href="https://wa.me/5493878413039?text=Hola%20Molina%20%26%20Asociados.%20No%20sé%20qué%20área%20corresponde.%20Quisiera%20orientación." target="_blank" rel="noopener">
+            <i class="bi bi-whatsapp"></i> WhatsApp
+          </a>
+          <a class="btn-cta btn-cta-call" href="tel:+543878413039">
+            <i class="bi bi-telephone"></i> Llamar
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- POR QUÉ ELEGIRNOS -->
+  <section class="why-section">
+    <div class="container">
+      <h2 class="section-title text-white">Por qué elegirnos</h2>
+      <div class="divider-gold"></div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="why-card fade-in">
+            <h5><i class="bi bi-shield-lock me-2" style="color: var(--dorado);"></i>Confidencialidad y estrategia</h5>
+            <p>Intervención técnica, evaluación de riesgos y planificación procesal con criterio preventivo y probatorio.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="why-card fade-in">
+            <h5><i class="bi bi-lightning-charge me-2" style="color: var(--dorado);"></i>Respuesta inmediata</h5>
+            <p>Canal directo por WhatsApp para urgencias, derivación rápida y seguimiento con trazabilidad de avances.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="why-card fade-in">
+            <h5><i class="bi bi-diagram-3 me-2" style="color: var(--dorado);"></i>Enfoque integral</h5>
+            <p>Equipo jurídico-contable para abordar el caso de forma completa: documentación, números, prueba y negociación.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESEÑAS / PRUEBA SOCIAL -->
+  <section class="reviews-section">
+    <div class="container">
+      <h2 class="section-title text-white">Opiniones de clientes</h2>
+      <div class="divider-gold"></div>
+
+      <div class="text-center mb-4">
+        <a class="google-badge"
+           href="https://www.google.com/search?sca_esv=22aeeb4370cbc6e4&sxsrf=AE3TifO32xMT8hRO6clGrTDJnHASWuy9vQ:1767064769413&si=AMgyJEtREmoPL4P1I5IDCfuA8gybfVI2d5Uj7QMwYCZHKDZ-E4f6QuliHTbkJCRyE14OMK--0-HMVz04JXGgzOSxPEAcKvRh-lj1b7ifviO-8IFClBiN9GYFsLR2QMbksgWxu28WvgxZN4lgoeHv7Rgqpb7xunXivR1qM_8oIaGzqkTsuiT7DoT5Xl4l61IOA4BmezuViz_v&q=Molina+%26+Asociados+-+Estudio+Jur%C3%ADdico+Contable+Or%C3%A1n+Opiniones"
+           target="_blank" rel="noopener"
+           aria-label="Ver calificación y reseñas en Google">
+          <i class="bi bi-google"></i>
+          <span class="gb-title">Google</span>
+          <span class="gb-stars">★★★★★</span>
+          <span class="gb-text">Ver reseñas verificadas</span>
+        </a>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="review-card slide-left">
+            <div class="stars">★★★★★</div>
+            <div class="quote">“Excelente profesional y cordial atención. Resolví mi consulta en tiempo y forma. Súper recomendable.”</div>
+            <p class="author">Félix Martín Gómez</p>
+            <p class="meta review-date" data-date="2024-08-01"></p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="review-card slide-right">
+            <div class="stars">★★★★★</div>
+            <div class="quote">“Excelentes profesionales, tanto los abogados como la contadora. Muy claros en la explicación y responsables.”</div>
+            <p class="author">Diego Toscano</p>
+            <p class="meta review-date" data-date="2024-08-01"></p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="review-card slide-left">
+            <div class="stars">★★★★★</div>
+            <div class="quote">“Excelente profesional. Me resolvió un juicio laboral que llevaba años detenido, con rapidez y muy buen resultado.”</div>
+            <p class="author">Marisol Garrido</p>
+            <p class="meta review-date" data-date="2021-01-01"></p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="review-card slide-right">
+            <div class="stars">★★★★★</div>
+            <div class="quote">“Profesionalismo y calidez humana. Dos cualidades difíciles de encontrar hoy en día. Súper recomendado.”</div>
+            <p class="author">Nilda Ferreira</p>
+            <p class="meta review-date" data-date="2022-01-01"></p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="review-card slide-left">
+            <div class="stars">★★★★★</div>
+            <div class="quote">“Excelente abogado. Más que conforme con su trabajo. Totalmente recomendable.”</div>
+            <p class="author">Cliente verificado</p>
+            <p class="meta review-date" data-date="2023-01-01"></p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="review-card slide-right">
+            <div class="stars">★★★★★</div>
+            <div class="quote">“Excelente abogado y, sobre todo, una gran persona. Éxitos, doctor.”</div>
+            <p class="author">Mirta Paz</p>
+            <p class="meta review-date" data-date="2021-01-01"></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-4">
+        <a href="https://www.google.com/search?sca_esv=22aeeb4370cbc6e4&sxsrf=AE3TifO32xMT8hRO6clGrTDJnHASWuy9vQ:1767064769413&si=AMgyJEtREmoPL4P1I5IDCfuA8gybfVI2d5Uj7QMwYCZHKDZ-E4f6QuliHTbkJCRyE14OMK--0-HMVz04JXGgzOSxPEAcKvRh-lj1b7ifviO-8IFClBiN9GYFsLR2QMbksgWxu28WvgxZN4lgoeHv7Rgqpb7xunXivR1qM_8oIaGzqkTsuiT7DoT5Xl4l61IOA4BmezuViz_v&q=Molina+%26+Asociados+-+Estudio+Jur%C3%ADdico+Contable+Or%C3%A1n+Opiniones&sa=X&ved=2ahUKEwiX2YCfreSRAxVzkZUCHVf-OTgQ0bkNegQIMBAD&biw=1920&bih=911&dpr=1"
+           class="btn btn-hero btn-hero-secondary"
+           style="border-color: rgba(255,255,255,0.6);"
+           aria-label="Ver reseñas en Google"
+           target="_blank" rel="noopener">
+          <i class="bi bi-google"></i> Ver más reseñas
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- STAFF -->
+  <section id="staff" class="staff-section-premium">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="section-title text-white">Nuestro Equipo Profesional</h2>
+        <div class="divider-gold"></div>
+        <p class="text-white-50 mx-auto" style="max-width: 860px;">
+          Equipo interdisciplinario integrado por abogados y contadores con sólida formación universitaria, orientado a resultados y al control de riesgos legales.
+        </p>
+      </div>
+
+      <div class="row g-4 justify-content-center">
+        <div class="col-md-6 col-lg-3">
+          <div class="staff-card fade-in delay-1">
+            <div class="img-wrapper">
+              <img src="img/staff1.jpg" alt="Javier Molina" loading="lazy" decoding="async">
+            </div>
+            <div class="card-content">
+              <h4>Javier Molina</h4>
+              <span class="badge-gold">Abogado</span>
+              <div class="staff-specs"><span class="staff-spec">Laboral</span><span class="staff-spec">Penal</span><span class="staff-spec">Civil</span></div>
+              <p class="university">Universidad Nacional de Tucumán</p>
+              <a href="https://wa.me/5493878413039?text=Hola%20Dr.%20Javier.%20Quisiera%20realizar%20una%20consulta." target="_blank" rel="noopener" class="staff-contact">
+                <i class="bi bi-whatsapp"></i> Contactar
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="staff-card fade-in delay-2">
+            <div class="img-wrapper">
+              <img src="img/staff2.jpg" alt="Yemina Molina" loading="lazy" decoding="async">
+            </div>
+            <div class="card-content">
+              <h4>Yemina Molina</h4>
+              <span class="badge-gold">Contadora Pública</span>
+              <div class="staff-specs"><span class="staff-spec">Contable</span><span class="staff-spec">Impuestos</span><span class="staff-spec">Sueldos</span></div>
+              <p class="university">Universidad Nacional de Salta</p>
+              <a href="https://wa.me/5493878413039?text=Hola%20Cra.%20Yemina.%20Quisiera%20realizar%20una%20consulta%20contable." target="_blank" rel="noopener" class="staff-contact">
+                <i class="bi bi-whatsapp"></i> Contactar
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="staff-card fade-in delay-3">
+            <div class="img-wrapper">
+              <img src="img/staff3.jpg" alt="Carmen A. Vides" loading="lazy" decoding="async">
+            </div>
+            <div class="card-content">
+              <h4>Carmen A. Vides</h4>
+              <span class="badge-gold">Abogada</span>
+              <div class="staff-specs"><span class="staff-spec">Consumidor</span><span class="staff-spec">Familia</span><span class="staff-spec">Administrativo</span></div>
+              <p class="university">Universidad Católica</p>
+              <a href="https://wa.me/5493878413039?text=Hola%20Dra.%20Carmen.%20Quisiera%20realizar%20una%20consulta." target="_blank" rel="noopener" class="staff-contact">
+                <i class="bi bi-whatsapp"></i> Contactar
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="staff-card fade-in delay-4">
+            <div class="img-wrapper">
+              <img src="img/staff4.jpg" alt="Agustín Salas" loading="lazy" decoding="async">
+            </div>
+            <div class="card-content">
+              <h4>Agustín Salas</h4>
+              <span class="badge-gold">Abogado</span>
+              <div class="staff-specs"><span class="staff-spec">ART</span><span class="staff-spec">Laboral</span><span class="staff-spec">Civil</span></div>
+              <p class="university">Universidad Nacional de Tucumán</p>
+              <a href="https://wa.me/5493878413039?text=Hola%20Dr.%20Agust%C3%ADn.%20Quisiera%20realizar%20una%20consulta." target="_blank" rel="noopener" class="staff-contact">
+                <i class="bi bi-whatsapp"></i> Contactar
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- PRENSA / EN LOS MEDIOS -->
+  <section id="prensa" class="prensa-section">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="section-title fade-in" style="color: var(--azul-oscuro);">En los medios</h2>
+        <div class="divider-gold"></div>
+        <p class="text-muted fade-in" style="max-width:640px;margin:0 auto;">
+          Casos con repercusión pública. Noticias de medios locales y provinciales sobre resultados obtenidos.
+        </p>
+      </div>
+      <div class="row g-4" id="noticias-grid">
+        <!-- Las noticias se cargan desde localStorage o se muestran estáticas -->
+        <div class="col-12 news-empty" id="noticias-empty">
+          <i class="bi bi-newspaper"></i>
+          Próximamente se publicarán las noticias del estudio.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PANEL DE ADMINISTRACIÓN (invisible salvo clic en trigger) -->
+  <button class="admin-trigger" id="adminTrigger" title="Administrar noticias">
+    <i class="bi bi-pencil-square"></i>
+  </button>
+
+  <div class="admin-overlay" id="adminOverlay">
+    <div class="admin-modal">
+      <div id="adminLogin">
+        <h4>Acceso al panel</h4>
+        <div class="admin-form-group">
+          <label>Contraseña</label>
+          <input type="password" id="adminPass" placeholder="Ingresá la clave...">
+        </div>
+        <button class="admin-btn-primary" onclick="checkAdminPass()">Ingresar</button>
+        <button class="admin-btn-secondary" onclick="closeAdmin()">Cancelar</button>
+        <div id="adminPassError" style="color:#dc3545;font-size:0.82rem;margin-top:8px;display:none;">Contraseña incorrecta.</div>
+      </div>
+
+      <div id="adminPanel" style="display:none;">
+        <h4>Publicar noticia</h4>
+        <div class="admin-form-group">
+          <label>Título de la noticia *</label>
+          <textarea id="n-titulo" rows="2" placeholder="Ej: Fallo histórico en caso de ART — trabajador obtiene indemnización completa"></textarea>
+        </div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+          <div class="admin-form-group">
+            <label>Medio *</label>
+            <input type="text" id="n-medio" placeholder="Ej: El Tribuno de Salta">
+          </div>
+          <div class="admin-form-group">
+            <label>Categoría *</label>
+            <select id="n-categoria">
+              <option>Laboral</option>
+              <option>Penal</option>
+              <option>Familia</option>
+              <option>Civil</option>
+              <option>Consumidor</option>
+              <option>ART</option>
+              <option>Administrativo</option>
+            </select>
+          </div>
+        </div>
+        <div class="admin-form-group">
+          <label>Fecha de publicación *</label>
+          <input type="date" id="n-fecha">
+        </div>
+        <div class="admin-form-group">
+          <label>Link a la nota (opcional)</label>
+          <input type="url" id="n-link" placeholder="https://eltribuno.com/...">
+        </div>
+        <button class="admin-btn-primary" onclick="publicarNoticia()">
+          <i class="bi bi-plus-circle me-2"></i>Publicar noticia
+        </button>
+        <div id="adminMsg" style="display:none;margin-top:10px;padding:10px;background:#f0faf4;border-left:4px solid #639922;font-size:0.85rem;color:#3B6D11;border-radius:0;"></div>
+
+        <div class="news-list-admin" id="adminListWrap">
+          <div style="font-size:0.78rem;font-weight:600;text-transform:uppercase;letter-spacing:1px;color:#999;margin-bottom:8px;">Noticias publicadas</div>
+          <div id="adminList"></div>
+        </div>
+
+        <button class="admin-btn-secondary" onclick="closeAdmin()" style="margin-top:16px;">Cerrar panel</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- FAQ -->
+  <section id="faq" class="faq-section">
+    <div class="container">
+      <h2 class="section-title" style="color: var(--azul-oscuro);">Preguntas frecuentes</h2>
+      <div class="divider-gold"></div>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-10">
+          <div class="accordion" id="faqAccordion">
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="q1">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#a1" aria-expanded="false" aria-controls="a1">
+                  ¿Atienden urgencias penales las 24 horas?
+                </button>
+              </h2>
+              <div id="a1" class="accordion-collapse collapse" aria-labelledby="q1" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  Sí. Para casos urgentes (detención, allanamiento, citaciones inmediatas), el canal más rápido es WhatsApp. Indique el hecho, jurisdicción y situación actual para orientar la intervención.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="q2">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#a2" aria-expanded="false" aria-controls="a2">
+                  ¿Qué información conviene enviar en la primera consulta?
+                </button>
+              </h2>
+              <div id="a2" class="accordion-collapse collapse" aria-labelledby="q2" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  Un resumen breve del caso, fechas relevantes, si existe notificación o citación, y documentación disponible. Recomendación: no comparta datos sensibles innecesarios en el primer mensaje.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="q3">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#a3" aria-expanded="false" aria-controls="a3">
+                  ¿Trabajan con medios de pago y planes?
+                </button>
+              </h2>
+              <div id="a3" class="accordion-collapse collapse" aria-labelledby="q3" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  Sí. Según el tipo de asunto, se pactan honorarios y alternativas de pago. Consulte y evaluamos la opción más adecuada.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="q4">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#a4" aria-expanded="false" aria-controls="a4">
+                  ¿Atienden de manera virtual?
+                </button>
+              </h2>
+              <div id="a4" class="accordion-collapse collapse" aria-labelledby="q4" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  Sí, se coordinan consultas virtuales cuando el caso lo permite, sin perjuicio de las presentaciones presenciales que exija el trámite.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="text-center mt-4">
+            <a class="btn btn-hero btn-hero-primary" href="https://wa.me/5493878413039?text=Hola%20Molina%20%26%20Asociados.%20Quisiera%20consultar%20y%20coordinar%20un%20turno." target="_blank" rel="noopener">
+              <i class="bi bi-calendar2-check"></i> Coordinar consulta
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="herramientas" style="background-color: #f4f4f4; padding: 80px 0;">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="section-title" style="color: var(--azul-oscuro);">Herramientas para Colegas</h2>
+        <div class="divider-gold"></div>
+        <p class="text-muted" style="max-width:680px;margin:0 auto;font-size:0.97rem;">
+          Sistema de generación automática de documentos legales. Completá los datos y descargá el documento en Word, sin salir del navegador.
+        </p>
+      </div>
+      <div class="row g-4 justify-content-center">
+
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 border-0 shadow-sm" style="border-radius:6px;border-top:4px solid var(--dorado);overflow:hidden;">
+            <div class="card-body p-4">
+              <div class="mb-3"><i class="bi bi-file-earmark-text" style="font-size:1.8rem;color:var(--dorado);"></i></div>
+              <h5 style="font-family:'DM Serif Display',serif;color:var(--azul-oscuro);font-weight:700;font-size:1rem;text-transform:uppercase;letter-spacing:1px;">Mesa Distribuidora</h5>
+              <p class="text-muted small mt-2 mb-0">Carátula de ingreso de demanda para todos los fueros. Soporta múltiples actores y demandados.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 border-0 shadow-sm" style="border-radius:6px;border-top:4px solid var(--dorado);overflow:hidden;">
+            <div class="card-body p-4">
+              <div class="mb-3"><i class="bi bi-shield-check" style="font-size:1.8rem;color:var(--dorado);"></i></div>
+              <h5 style="font-family:'DM Serif Display',serif;color:var(--azul-oscuro);font-weight:700;font-size:1rem;text-transform:uppercase;letter-spacing:1px;">Poder Consumidor</h5>
+              <p class="text-muted small mt-2 mb-0">Poder administrativo y judicial ante la Secretaría de Defensa del Consumidor. Ley 24.240.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 border-0 shadow-sm" style="border-radius:6px;border-top:4px solid var(--dorado);overflow:hidden;">
+            <div class="card-body p-4">
+              <div class="mb-3"><i class="bi bi-hammer" style="font-size:1.8rem;color:var(--dorado);"></i></div>
+              <h5 style="font-family:'DM Serif Display',serif;color:var(--azul-oscuro);font-weight:700;font-size:1rem;text-transform:uppercase;letter-spacing:1px;">Carta Poder Laboral</h5>
+              <p class="text-muted small mt-2 mb-0">Poder especial para juicio ante el Juzgado del Trabajo de Orán. LCT y leyes complementarias.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 border-0 shadow-sm" style="border-radius:6px;border-top:4px solid var(--dorado);overflow:hidden;">
+            <div class="card-body p-4">
+              <div class="mb-3"><i class="bi bi-file-earmark-check" style="font-size:1.8rem;color:var(--dorado);"></i></div>
+              <h5 style="font-family:'DM Serif Display',serif;color:var(--azul-oscuro);font-weight:700;font-size:1rem;text-transform:uppercase;letter-spacing:1px;">Pacto de Cuota Litis</h5>
+              <p class="text-muted small mt-2 mb-0">Acuerdo de honorarios entre cliente y profesional. Con firmas al pie. Compatible con todos los poderes.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 border-0 shadow-sm" style="border-radius:6px;border-top:4px solid var(--azul-oscuro);overflow:hidden;background:var(--azul-oscuro);">
+            <div class="card-body p-4 d-flex flex-column justify-content-between">
+              <div>
+                <div class="mb-3"><i class="bi bi-lightning-charge-fill" style="font-size:1.8rem;color:var(--dorado);"></i></div>
+                <h5 style="font-family:'DM Serif Display',serif;color:white;font-weight:700;font-size:1rem;text-transform:uppercase;letter-spacing:1px;">Abrir el sistema</h5>
+                <p style="color:rgba(255,255,255,0.6);" class="small mt-2">Accedé al generador completo con todas las herramientas disponibles.</p>
+              </div>
+              <a href="formulario.html" target="_blank" rel="noopener"
+                 class="btn mt-3 fw-bold text-uppercase"
+                 style="background:var(--dorado);color:white;border:none;border-radius:0;letter-spacing:1px;font-size:0.82rem;padding:12px 18px;">
+                <i class="bi bi-box-arrow-up-right me-2"></i>Abrir Herramientas
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto-mapa" class="contact-map-section">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="section-title" style="color: var(--azul-oscuro);">Contacto y Ubicación</h2>
+        <div class="divider-gold"></div>
+      </div>
+
+      <div class="row">
+        <div class="col-lg-5 mb-4">
+          <div class="contact-form-box">
+            <h4 class="mb-4" style="font-family: 'DM Serif Display', serif; color: var(--azul-oscuro); text-transform: uppercase; letter-spacing:1px;">
+              Envíenos su consulta
+            </h4>
+
+            <form id="contactForm"
+                  name="consulta-estudio"
+                  method="POST"
+                  action="/"
+                  data-netlify="true"
+                  data-netlify-honeypot="bot-field">
+
+              <input type="hidden" name="form-name" value="consulta-estudio" />
+
+              <p style="display:none;">
+                <label>Si sos humano, dejá esto vacío: <input name="bot-field" /></label>
+              </p>
+
+              <input id="nombre" name="nombre" type="text" class="form-control" placeholder="Nombre y Apellido" required>
+              <input id="telefono" name="telefono" type="tel" class="form-control" placeholder="Teléfono" required>
+              <input id="email" name="email" type="email" class="form-control" placeholder="Email (Opcional)">
+              <textarea id="mensaje" name="mensaje" class="form-control" rows="4" placeholder="Describa brevemente su caso..." required></textarea>
+
+              <div class="form-check mb-2">
+                <input class="form-check-input" type="checkbox" value="acepto" id="consentimiento" name="consentimiento" required>
+                <label class="form-check-label" for="consentimiento" style="font-size:0.86rem;color:#444;">
+                  Acepto la <a href="/privacidad.html" target="_blank" rel="noopener">Política de Privacidad</a> y el tratamiento de mis datos para gestionar la consulta.
+                </label>
+              </div>
+
+              <div class="small-legal">
+                Protección de Datos (Ley 25.326): la información enviada se utilizará exclusivamente para gestionar su consulta. Evite incluir datos sensibles innecesarios en el primer contacto.
+                <a href="/privacidad.html" class="footer-link" target="_blank" rel="noopener">Ver Política</a>
+              </div>
+
+              <button type="submit" class="btn-enviar mt-3">ENVIAR CONSULTA</button>
+
+              <div class="form-alert" id="formAlert">
+                Consulta enviada correctamente. Si desea acelerar la respuesta, envíe también por WhatsApp.
+              </div>
+
+              <a class="btn-wa mt-3" id="btnWhatsAppFromForm" href="https://wa.me/5493878413039" target="_blank" rel="noopener">
+                <i class="bi bi-whatsapp"></i> ENVIAR POR WHATSAPP
+              </a>
+            </form>
+          </div>
+        </div>
+
+        <div class="col-lg-7">
+          <div class="map-container">
+            <iframe
+              src="https://maps.google.com/maps?q=Belgrano+517,+San+Ramon+de+la+Nueva+Oran,+Salta&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              width="100%" height="100%"
+              style="border:0; min-height: 450px;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Mapa: Belgrano 517, Orán, Salta">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="row g-4 align-items-start">
+        <div class="col-lg-4 text-center text-lg-start">
+          <h5>Estudio</h5>
+          <div class="text-white-50">Estudio Jurídico y Contable Molina & Asociados</div>
+          <div class="mt-2">
+            <a class="footer-link" href="tel:+543878413039"><i class="bi bi-telephone me-2"></i>+54 9 3878 413039</a>
+          </div>
+          <div class="mt-2">
+            <span class="text-white-50"><i class="bi bi-geo-alt me-2"></i>Belgrano 517 — Orán, Salta</span>
+          </div>
+        </div>
+
+        <div class="col-lg-4 text-center">
+          <h5>Atención</h5>
+          <div class="footer-badges">
+            <div class="footer-badge">Confidencialidad</div>
+            <div class="footer-badge">Respuesta inmediata</div>
+            <div class="footer-badge">Enfoque integral</div>
+          </div>
+          <div class="mt-3">
+            <a class="footer-link" href="/privacidad.html" target="_blank" rel="noopener">Política de Privacidad</a>
+          </div>
+        </div>
+
+        <div class="col-lg-4 text-center text-lg-end">
+          <h5>Contacto</h5>
+          <div>
+            <a class="footer-link" href="https://wa.me/5493878413039?text=Hola%20Molina%20%26%20Asociados.%20Quisiera%20realizar%20una%20consulta." target="_blank" rel="noopener">
+              <i class="bi bi-whatsapp me-2"></i>WhatsApp
+            </a>
+          </div>
+          <div class="mt-2 text-white-50" style="font-size:0.88rem;">
+            © <span id="anio-footer"></span> Molina &amp; Asociados. Todos los derechos reservados.
+          </div>
+        </div>
+      </div>
+
+  
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp flotante -->
+  <a href="https://wa.me/5493878413039?text=Hola%20Molina%20%26%20Asociados.%20Quisiera%20realizar%20una%20consulta." class="whatsapp-float" target="_blank" rel="noopener" aria-label="Abrir WhatsApp">
+    <i class="bi bi-whatsapp"></i>
+  </a>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    // Navbar sólida al scrollear
+    document.addEventListener("scroll", () => {
+      const nav = document.querySelector(".navbar-custom");
+      if (!nav) return;
+      nav.classList.toggle("navbar-scrolled", window.scrollY > 40);
+    });
+
+    // Cerrar menú móvil al clickear un link (Bootstrap 5: hide explícito)
+    document.querySelectorAll('.navbar-nav .nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        const navCollapse = document.getElementById('navbarNav');
+        if (navCollapse && navCollapse.classList.contains('show')) {
+          const bsCollapse = bootstrap.Collapse.getOrCreateInstance(navCollapse);
+          bsCollapse.hide();
+        }
+      });
+    });
+
+    // Netlify Forms por AJAX (sin salir de la página) + botón WhatsApp con texto precargado
+    (function () {
+      const form = document.getElementById("contactForm");
+      const alertBox = document.getElementById("formAlert");
+      const waBtn = document.getElementById("btnWhatsAppFromForm");
+      if (!form || !alertBox || !waBtn) return;
+
+      function buildWhatsAppMessage() {
+        const nombre = (document.getElementById("nombre").value || "").trim();
+        const tel = (document.getElementById("telefono").value || "").trim();
+        const email = (document.getElementById("email").value || "").trim();
+        const msg = (document.getElementById("mensaje").value || "").trim();
+
+        const lines = [];
+        lines.push(`Hola, soy ${nombre}.`);
+        lines.push(`Tel: ${tel}`);
+        if (email) lines.push(`Email: ${email}`);
+        lines.push("");
+        lines.push(`Consulta: ${msg}`);
+
+        return encodeURIComponent(lines.join("\n"));
+      }
+
+      ["input", "change"].forEach(evt => {
+        form.addEventListener(evt, () => {
+          waBtn.href = `https://wa.me/5493878413039?text=${buildWhatsAppMessage()}`;
+        });
+      });
+
+      waBtn.href = `https://wa.me/5493878413039?text=${buildWhatsAppMessage()}`;
+
+      form.addEventListener("submit", async (e) => {
+        e.preventDefault();
+
+        if (!form.checkValidity()) {
+          form.classList.add("was-validated");
+          return;
+        }
+
+        try {
+          const formData = new FormData(form);
+          const body = new URLSearchParams(formData).toString();
+
+          const res = await fetch(form.getAttribute("action") || "/", {
+            method: "POST",
+            headers: { "Content-Type": "application/x-www-form-urlencoded" },
+            body
+          });
+
+          if (res.ok) {
+            alertBox.style.display = "block";
+          } else {
+            alertBox.style.display = "block";
+            alertBox.textContent = "No pudimos enviar el formulario en este momento. Por favor, envíe su consulta por WhatsApp.";
+          }
+        } catch (err) {
+          alertBox.style.display = "block";
+          alertBox.textContent = "No pudimos enviar el formulario en este momento. Por favor, envíe su consulta por WhatsApp.";
+        }
+      });
+    })();
+
+    // ── Año dinámico ──
+    (function(){ var el=document.getElementById('anio-footer'); if(el) el.textContent=new Date().getFullYear(); })();
+
+    // ── Fechas de reseñas dinámicas ──
+    (function() {
+      document.querySelectorAll('.review-date[data-date]').forEach(function(el) {
+        var then = new Date(el.dataset.date);
+        var now = new Date();
+        var months = (now.getFullYear()-then.getFullYear())*12 + (now.getMonth()-then.getMonth());
+        var years = Math.round(months/12);
+        if (months < 1) el.textContent = 'Hace menos de un mes';
+        else if (months < 12) el.textContent = 'Hace ' + months + ' ' + (months===1?'mes':'meses');
+        else el.textContent = 'Hace ' + years + ' ' + (years===1?'año':'años');
+      });
+    })();
+
+
+    // ── CONTRASEÑA ADMIN (cambiala cuando quieras) ──
+    const ADMIN_PASS = 'molina2026';
+
+    // ── INTERSECTION OBSERVER (fade-in, slide, divider) ──
+    (function() {
+      if (!window.IntersectionObserver) return;
+      const obs = new IntersectionObserver((entries) => {
+        entries.forEach(e => {
+          if (e.isIntersecting) {
+            e.target.classList.add('visible');
+            obs.unobserve(e.target);
+          }
+        });
+      }, { threshold: 0.12 });
+
+      document.querySelectorAll('.fade-in, .slide-left, .slide-right, .divider-gold').forEach(el => obs.observe(el));
+    })();
+
+    // ── CONTADORES ANIMADOS EN STATS ──
+    (function() {
+      if (!window.IntersectionObserver) return;
+      const statObs = new IntersectionObserver((entries) => {
+        entries.forEach(e => {
+          if (!e.isIntersecting) return;
+          const el = e.target;
+          const raw = el.dataset.target;
+          if (!raw) return;
+          statObs.unobserve(el);
+          const isFloat = raw.includes('.');
+          const end = parseFloat(raw);
+          const duration = 1400;
+          const start = performance.now();
+          function tick(now) {
+            const p = Math.min((now - start) / duration, 1);
+            const ease = 1 - Math.pow(1 - p, 3);
+            const val = isFloat ? (end * ease).toFixed(1) : Math.round(end * ease);
+            el.textContent = el.dataset.prefix + val + el.dataset.suffix;
+            if (p < 1) requestAnimationFrame(tick);
+          }
+          requestAnimationFrame(tick);
+        });
+      }, { threshold: 0.5 });
+
+      document.querySelectorAll('.stat-number[data-target]').forEach(el => statObs.observe(el));
+    })();
+
+    // ── NOTICIAS SISTEMA ──
+    const STORAGE_KEY = 'molina_noticias_v1';
+
+    function getNoticias() {
+      try { return JSON.parse(localStorage.getItem(STORAGE_KEY)) || []; }
+      catch(e) { return []; }
+    }
+    function saveNoticias(arr) {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(arr));
+    }
+
+    function renderNoticias() {
+      const noticias = getNoticias();
+      const grid = document.getElementById('noticias-grid');
+      const empty = document.getElementById('noticias-empty');
+      if (!grid) return;
+
+      const old = grid.querySelectorAll('.col-news-item');
+      old.forEach(el => el.remove());
+
+      if (noticias.length === 0) {
+        if (empty) empty.style.display = 'block';
+        return;
+      }
+      if (empty) empty.style.display = 'none';
+
+      noticias.slice().reverse().forEach((n, idx) => {
+        const fecha = n.fecha ? new Date(n.fecha).toLocaleDateString('es-AR', {day:'numeric',month:'long',year:'numeric'}) : '';
+        const col = document.createElement('div');
+        col.className = 'col-md-6 col-lg-4 col-news-item';
+        col.innerHTML = `
+          <div class="news-card-item">
+            <div class="news-card-thumb">
+              <span class="news-cat-badge">${n.categoria}</span>
+              <span class="news-icon-bg"><i class="bi bi-newspaper"></i></span>
+            </div>
+            <div class="news-card-body">
+              <div class="news-card-date">${fecha}</div>
+              <div class="news-card-title">${n.titulo}</div>
+              <div class="news-card-source">
+                <div class="news-source-dot"></div>${n.medio}
+              </div>
+              ${n.link ? `<a href="${n.link}" target="_blank" rel="noopener" class="news-card-link"><i class="bi bi-box-arrow-up-right"></i>Leer nota</a>` : ''}
+            </div>
+          </div>`;
+        grid.appendChild(col);
+        // Staggered fade-in: no animation class dependency, just opacity transition
+        col.style.opacity = '0';
+        col.style.transform = 'translateY(22px)';
+        col.style.transition = `opacity 0.55s ease ${idx * 0.1}s, transform 0.55s ease ${idx * 0.1}s`;
+        requestAnimationFrame(() => requestAnimationFrame(() => {
+          col.style.opacity = '1';
+          col.style.transform = 'translateY(0)';
+        }));
+      });
+    }
+
+    function renderAdminList() {
+      const list = document.getElementById('adminList');
+      if (!list) return;
+      const noticias = getNoticias();
+      if (noticias.length === 0) { list.innerHTML = '<div style="color:#aaa;font-size:0.82rem;">Sin noticias publicadas aún.</div>'; return; }
+      list.innerHTML = noticias.slice().reverse().map((n, i) => `
+        <div class="news-list-item">
+          <span style="flex:1;margin-right:10px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">${n.titulo}</span>
+          <button onclick="eliminarNoticia(${noticias.length - 1 - i})" title="Eliminar"><i class="bi bi-trash"></i></button>
+        </div>`).join('');
+    }
+
+    function publicarNoticia() {
+      const titulo = document.getElementById('n-titulo').value.trim();
+      const medio = document.getElementById('n-medio').value.trim();
+      const categoria = document.getElementById('n-categoria').value;
+      const fecha = document.getElementById('n-fecha').value;
+      const link = document.getElementById('n-link').value.trim();
+      const msg = document.getElementById('adminMsg');
+
+      if (!titulo || !medio) {
+        msg.textContent = 'Completá el título y el medio.';
+        msg.style.background = '#fff0f0'; msg.style.borderLeftColor = '#dc3545'; msg.style.color = '#dc3545';
+        msg.style.display = 'block';
+        return;
+      }
+      const noticias = getNoticias();
+      noticias.push({ titulo, medio, categoria, fecha, link, id: Date.now() });
+      saveNoticias(noticias);
+      renderNoticias();
+      renderAdminList();
+
+      document.getElementById('n-titulo').value = '';
+      document.getElementById('n-medio').value = '';
+      document.getElementById('n-link').value = '';
+      document.getElementById('n-fecha').value = '';
+
+      msg.textContent = '✓ Noticia publicada correctamente.';
+      msg.style.background = '#f0faf4'; msg.style.borderLeftColor = '#639922'; msg.style.color = '#3B6D11';
+      msg.style.display = 'block';
+      setTimeout(() => msg.style.display = 'none', 3000);
+    }
+
+    function eliminarNoticia(idx) {
+      const noticias = getNoticias();
+      noticias.splice(idx, 1);
+      saveNoticias(noticias);
+      renderNoticias();
+      renderAdminList();
+    }
+
+    function checkAdminPass() {
+      const val = document.getElementById('adminPass').value;
+      const err = document.getElementById('adminPassError');
+      if (val === ADMIN_PASS) {
+        document.getElementById('adminLogin').style.display = 'none';
+        document.getElementById('adminPanel').style.display = 'block';
+        document.getElementById('n-fecha').value = new Date().toISOString().split('T')[0];
+        renderAdminList();
+      } else {
+        err.style.display = 'block';
+        document.getElementById('adminPass').value = '';
+      }
+    }
+
+    function closeAdmin() {
+      document.getElementById('adminOverlay').classList.remove('show');
+      document.getElementById('adminLogin').style.display = 'block';
+      document.getElementById('adminPanel').style.display = 'none';
+      document.getElementById('adminPass').value = '';
+      document.getElementById('adminPassError').style.display = 'none';
+    }
+
+    document.addEventListener('DOMContentLoaded', function() {
+      renderNoticias();
+
+      const trigger = document.getElementById('adminTrigger');
+      if (trigger) trigger.addEventListener('click', () => document.getElementById('adminOverlay').classList.add('show'));
+
+      document.getElementById('adminOverlay').addEventListener('click', function(e) {
+        if (e.target === this) closeAdmin();
+      });
+
+      document.getElementById('adminPass').addEventListener('keydown', function(e) {
+        if (e.key === 'Enter') checkAdminPass();
+      });
+    });
+
+  </script>
+
+<script>
+        // 1. DICCIONARIO DE CÓDIGOS (Igual al de Python)
+        const codigosPorFuero = {
+            "C": [
+                { nro: "112", desc: "ORDINARIO - C" },
+                { nro: "134", desc: "ESCRITURACION - C" },
+                { nro: "237", desc: "DESALOJO - C" },
+                { nro: "240", desc: "COBRO DE PESOS - C" },
+                { nro: "293", desc: "DAÑOS Y PERJUICIOS - C" },
+                { nro: "192", desc: "SUCESORIO - C" }
+                // Aquí puedes agregar el resto de códigos de la app original
+            ],
+            "F": [
+                { nro: "602", desc: "ALIMENTOS - F" },
+                { nro: "720", desc: "DIVORCIO UNILATERAL - F" },
+                { nro: "726", desc: "REGIMEN DE COMUNICACION - F" },
+                { nro: "728", desc: "CUIDADO PERSONAL - F" }
+            ],
+            "E": [
+                { nro: "355", desc: "EJECUTIVO - E" },
+                { nro: "354", desc: "PREPARACION VIA EJECUTIVA - E" },
+                { nro: "358", desc: "EJECUCION FISCAL - E" }
+            ],
+            "V": [
+                { nro: "901", desc: "VIOLENCIA FAMILIAR - V" },
+                { nro: "902", desc: "VIOLENCIA DE GENERO - V" }
+            ]
+        };
+
+        // 2. FUNCIÓN PARA ACTUALIZAR SELECT DE OBJETOS
+        function actualizarObjetos() {
+            const fueroSeleccionado = document.getElementById("fuero").value;
+            const selectObjeto = document.getElementById("objeto");
+            
+            selectObjeto.innerHTML = ""; // Limpiar
+            
+            if (fueroSeleccionado === "") {
+                selectObjeto.innerHTML = '<option value="">Primero seleccione un fuero...</option>';
+                return;
+            }
+
+            const opciones = codigosPorFuero[fueroSeleccionado];
+            opciones.forEach(opcion => {
+                let opt = document.createElement("option");
+                opt.value = opcion.nro + "|" + opcion.desc; 
+                opt.innerHTML = opcion.nro + " - " + opcion.desc;
+                selectObjeto.appendChild(opt);
+            });
+        }
+
+        // 3. FUNCIÓN PARA LEER EL ARCHIVO WORD Y REEMPLAZAR DATOS
+        function generarDocumento(event) {
+            event.preventDefault(); // Evita que la página se recargue
+
+            // Obtener datos del formulario
+            const objSeleccionado = document.getElementById("objeto").value.split("|");
+            const codigo_nro = objSeleccionado[0];
+            const codigo_desc = objSeleccionado[1];
+            
+            const fueroTexto = document.getElementById("fuero").options[document.getElementById("fuero").selectedIndex].text;
+            
+            // Obtener fecha actual
+            const hoy = new Date();
+            const fechaStr = hoy.getDate() + "/" + (hoy.getMonth() + 1) + "/" + hoy.getFullYear();
+
+            const datos = {
+                FUERO: fueroTexto,
+                actor_nombre: document.getElementById("actor_nombre").value,
+                actor_tipo_doc: document.getElementById("actor_tipo_doc").value,
+                actor_dni: document.getElementById("actor_dni").value,
+                actor_domicilio: document.getElementById("actor_domicilio").value,
+                
+                demandado_nombre: document.getElementById("demandado_nombre").value,
+                demandado_tipo_doc: document.getElementById("demandado_tipo_doc").value,
+                demandado_nro_doc: document.getElementById("demandado_nro_doc").value,
+                demandado_domicilio: document.getElementById("demandado_domicilio").value,
+                
+                datos_abogado: document.getElementById("datos_abogado").value,
+                firma_abogado: document.getElementById("datos_abogado").value,
+                código_matricula: document.getElementById("código_matricula").value,
+                codigo_nro: codigo_nro,
+                codigo_desc: codigo_desc,
+                monto: document.getElementById("monto").value,
+                fecha: fechaStr
+            };
+
+            // Cargar la plantilla .docx
+            // IMPORTANTE: El archivo "formulario ingreso demanda.docx" debe estar en la misma carpeta que el index.html
+            PizZipUtils.getBinaryContent("formulario ingreso demanda.docx", function(error, content) {
+                if (error) {
+                    alert("Error: No se encontró la plantilla 'formulario ingreso demanda.docx'. Asegúrese de que esté subida junto a su página.");
+                    throw error;
+                }
+
+                var zip = new PizZip(content);
+                var doc = new window.docxtemplater(zip, {
+                    paragraphLoop: true,
+                    linebreaks: true,
+                });
+
+                // Renderizar documento con los datos capturados
+                doc.render(datos);
+
+                var out = doc.getZip().generate({
+                    type: "blob",
+                    mimeType: "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                });
+                
+                // Guardar y descargar el archivo
+                const nombreArchivo = "Demanda_" + datos.actor_nombre.replace(/\s+/g, '_') + ".docx";
+                saveAs(out, nombreArchivo);
+                
+                // Mostrar mensaje de éxito
+                document.getElementById("mensaje_estado").style.display = "block";
+                setTimeout(() => document.getElementById("mensaje_estado").style.display = "none", 4000);
+            });
+        }
+    </script>
+
+</body>
+</html>
